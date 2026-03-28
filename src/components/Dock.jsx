@@ -1,11 +1,13 @@
 import { dockApps } from '#constants';
 import { useGSAP } from '@gsap/react';
 import gsap from 'gsap';
-import React, { useRef } from 'react'
+import React, { use, useRef } from 'react'
 import { Tooltip } from 'react-tooltip'
+import useWindowStore from '#store/window.js';
 
 const Dock = () => {
   const dockRef = useRef(null);
+  const {openWindow,closeWindow,windows} = useWindowStore();
 
   useGSAP(()=>{
     const dock = dockRef.current;
@@ -21,7 +23,7 @@ const Dock = () => {
         const center = iconLeft - left + width / 2 ; 
         const distance = Math.abs(mouseX - center);
 
-        const intensity = Math.exp(-(distance ** 2.5) / 20000);
+        const intensity = Math.exp(-(distance ** 3) / 20000);
 
         gsap.to(icon,{
           scale:1+0.25*intensity,
@@ -57,7 +59,19 @@ const Dock = () => {
 
   }, []);
 
-  const toggleApp = (app)=>{};
+  const toggleApp = (app)=>{
+    if(!app.canOpen) return;
+
+    const window = windows[app.id];
+
+    if(window.isOpen){
+      closeWindow(app.id);
+    }else{
+      openWindow(app.id);
+    }
+
+    // console.log(window);
+  };
 
   return (
     <section id="dock">
@@ -70,7 +84,7 @@ const Dock = () => {
                     data-tooltip-content={name}
                     data-tooltip-delay-show={500}
                     disabled={!canOpen}
-                    onClick={()=>toggleApp({id,name})}    
+                    onClick={()=>toggleApp({id,name,canOpen})}    
                 >
                    <img src={`/images/${icon}`} alt={name} loading="lazy" className={canOpen ? "" : "opacity-60"}/> 
                 </button>

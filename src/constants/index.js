@@ -77,22 +77,22 @@ const dockApps = [
 const blogPosts = [
   {
     id: 1,
-    date: "Sep 2, 2025",
+    // date: "Sep 2, 2025",
     title:
-      "TypeScript Explained: What It Is, Why It Matters, and How to Master It",
+      "How Large Language Models Work",
     image: "/images/blog1.png",
-    link: "https://jsmastery.com/blog/typescript-explained-what-it-is-why-it-matters-and-how-to-master-it",
+    link: "https://medium.com/data-science-at-microsoft/how-large-language-models-work-91c362f5b78f",
   },
   {
     id: 2,
-    date: "Aug 28, 2025",
-    title: "The Ultimate Guide to Mastering Three.js for 3D Development",
+    // date: "Aug 28, 2025",
+    title: "The Agentic AI ",
     image: "/images/blog2.png",
-    link: "https://jsmastery.com/blog/the-ultimate-guide-to-mastering-three-js-for-3d-development",
+    link: "https://medium.com/@patnaik.sankar/what-is-agentic-ai-and-why-it-matters-in-the-generative-ai-world-10a508b6818a",
   },
   {
     id: 3,
-    date: "Aug 15, 2025",
+    // date: "Aug 15, 2025",
     title: "The Ultimate Guide to Mastering GSAP Animations",
     image: "/images/blog3.png",
     link: "https://jsmastery.com/blog/the-ultimate-guide-to-mastering-gsap-animations",
@@ -101,28 +101,28 @@ const blogPosts = [
 
 const techStack = [
   {
-    category: "Frontend",
-    items: ["React.js", "Next.js", "TypeScript"],
+    category: "Programming",
+    items: ["C++", "Python", "SQL", "JavaScript"],
   },
   {
-    category: "Mobile",
-    items: ["React Native", "Expo"],
+    category: "Web Dev",
+    items: ["HTML/CSS", "React.js", "Express.js", "Node.js"],
   },
   {
-    category: "Styling",
-    items: ["Tailwind CSS", "Sass", "CSS"],
+    category: "AI&ML",
+    items: ["NumPy", "Pandas", "Matplotlib","Langchain"],
   },
-  {
-    category: "Backend",
-    items: ["Node.js", "Express", "NestJS", "Hono"],
-  },
+  // {
+  //   category: "Backend",
+  //   items: ["Node.js", "Express", "NestJS", "Hono"],
+  // },
   {
     category: "Database",
-    items: ["MongoDB", "PostgreSQL"],
+    items: ["MongoDB", "SQL"],
   },
   {
     category: "Dev Tools",
-    items: ["Git", "GitHub", "Docker"],
+    items: ["Git", "GitHub", "Postman","Google Colab"],
   },
 ];
 
@@ -132,28 +132,28 @@ const socials = [
     text: "Github",
     icon: "/icons/github.svg",
     bg: "#f4656b",
-    link: "https://github.com/JavaScript-Mastery-Pro",
+    link: "https://github.com/Abdal192003",
   },
   {
     id: 2,
-    text: "Platform",
-    icon: "/icons/atom.svg",
+    text: "Leetcode",
+    // icon: "/icons/atom.svg",
     bg: "#4bcb63",
-    link: "https://jsmastery.com/",
+    link: "https://leetcode.com/u/leetabdalcode123/",
   },
   {
     id: 3,
-    text: "Twitter/X",
-    icon: "/icons/twitter.svg",
+    text: "CodeForces",
+    // icon: "/icons/twitter.svg",
     bg: "#ff866b",
-    link: "https://x.com/jsmasterypro",
+    link: "https://codeforces.com/profile/Abdalcode",
   },
   {
     id: 4,
     text: "LinkedIn",
     icon: "/icons/linkedin.svg",
     bg: "#05b6f6",
-    link: "https://www.linkedin.com/company/javascriptmastery/posts/?feedView=all",
+    link: "https://www.linkedin.com/in/abdal-ahmad-khan-b09268240/",
   },
 ];
 
@@ -225,7 +225,7 @@ const WORK_LOCATION = {
     // ▶ Project 1
     {
       id: 5,
-      name: "Nike Ecommerce Website Application",
+      name: "Stock Price Prediction Application",
       icon: "/images/folder.png",
       kind: "folder",
       position: "top-10 left-5", // icon position inside Finder
@@ -233,35 +233,35 @@ const WORK_LOCATION = {
       children: [
         {
           id: 1,
-          name: "Nike Project.txt",
+          name: "Stock Price Prediction.txt",
           icon: "/images/txt.png",
           kind: "file",
           fileType: "txt",
           position: "top-5 left-10",
           description: [
-            "The Nike eCommerce website is a sleek and modern platform designed for shopping the latest Nike collections.",
-            "Instead of a simple online store, it delivers an immersive experience with bold visuals, interactive product displays, and smooth navigation.",
-            "Think of it like walking into a flagship Nike store—but right from your phone or laptop.",
-            "It's built with Next.js and Tailwind, ensuring fast performance, responsive design, and a clean, premium look.",
+            "This project is a web-based stock price prediction system that uses a Long Short-Term Memory (LSTM) deep learning model to forecast future stock prices based on historical market data. The application is built using Streamlit, providing an interactive interface where users can input a stock symbol and visualize predictions.",
+            "The system fetches historical stock data using the yFinance API, processes it using data normalization techniques like MinMaxScaler, and feeds it into a pre-trained LSTM model for prediction. It also calculates and displays moving averages (MA50, MA100, MA200) to help users understand market trends.",
+            "The predicted stock prices are compared with actual prices through graphical visualization, enabling users to analyze model performance. Additionally, evaluation metrics such as Mean Squared Error (MSE) and R² score are used to measure prediction accuracy.",
+            "Overall, this project demonstrates the application of time-series forecasting, deep learning, and data visualization in financial analytics, making it useful for understanding stock trends and assisting in investment decision-making.",
           ],
         },
         {
           id: 2,
-          name: "nike.com",
+          name: "Project Link",
           icon: "/images/safari.png",
           kind: "file",
           fileType: "url",
-          href: "https://youtu.be/fZdTYswuZjU?si=Awjl-pIst9e09_UU",
+          href: "https://github.com/Abdal192003/prediction-stock-app",
           position: "top-10 right-20",
         },
         {
           id: 4,
-          name: "nike.png",
+          name: "Stock Price Prediction App.png",
           icon: "/images/image.png",
           kind: "file",
           fileType: "img",
           position: "top-52 right-80",
-          imageUrl: "/images/project-1.png",
+          imageUrl: "/images/stockprice.png",
         },
         {
           id: 5,
@@ -278,7 +278,7 @@ const WORK_LOCATION = {
     // ▶ Project 2
     {
       id: 6,
-      name: "AI Resume Analyzer",
+      name: "Chat with Multiple PDFs",
       icon: "/images/folder.png",
       kind: "folder",
       position: "top-52 right-80",
@@ -286,35 +286,33 @@ const WORK_LOCATION = {
       children: [
         {
           id: 1,
-          name: "AI Resume Analyzer Project.txt",
+          name: "Chat with Multiple PDFs.txt",
           icon: "/images/txt.png",
           kind: "file",
           fileType: "txt",
           position: "top-5 right-10",
           description: [
-            "AI Resume Analyzer is a smart tool that helps you perfect your resume with instant feedback.",
-            "Instead of guessing what recruiters want, you get AI-powered insights on keywords, formatting, and overall impact.",
-            "Think of it like having a career coach—pointing out strengths, fixing weaknesses, and boosting your chances of landing interviews.",
-            "It's built with Next.js and Tailwind, so it runs fast, looks professional, and works seamlessly on any device.",
+            "A Streamlit-based web application that allows you to upload multiple PDF files and chat with an AI assistant about their contents. The application uses Google's Gemini AI for natural language processing and FAISS for efficient document retrieval.",
+            "Users can upload PDFs, which are then processed and indexed for quick access. The AI assistant can answer questions, summarize content, and provide insights based on the uploaded documents.",
           ],
         },
         {
           id: 2,
-          name: "ai-resume-analyzer.com",
+          name: "Project Link",
           icon: "/images/safari.png",
           kind: "file",
           fileType: "url",
-          href: "https://youtu.be/iYOz165wGkQ?si=R1hs8Legl200m0Cl",
+          href: "https://github.com/Abdal192003/Multiple-chat-app",
           position: "top-20 left-20",
         },
         {
           id: 4,
-          name: "ai-resume-analyzer.png",
+          name: "chat-with-pdfs.png",
           icon: "/images/image.png",
           kind: "file",
           fileType: "img",
           position: "top-52 left-80",
-          imageUrl: "/images/project-2.png",
+          // imageUrl: "/images/project-2.png",
         },
         {
           id: 5,
@@ -331,7 +329,7 @@ const WORK_LOCATION = {
     // ▶ Project 3
     {
       id: 7,
-      name: "Food Delivery App",
+      name: "AI Mock Interviews App",
       icon: "/images/folder.png",
       kind: "folder",
       position: "top-10 left-80",
@@ -339,35 +337,33 @@ const WORK_LOCATION = {
       children: [
         {
           id: 1,
-          name: "Food Delivery App Project.txt",
+          name: "AI Mock Interviews App.txt",
           icon: "/images/txt.png",
           kind: "file",
           fileType: "txt",
           position: "top-5 left-10",
           description: [
-            "Our Food Delivery App is a fast and convenient way to order meals from your favorite restaurants.",
-            "Instead of making calls or waiting in line, you can browse menus, customize orders, and track deliveries in real time.",
-            "Think of it like having your favorite restaurants in your pocket—ready to deliver anytime, anywhere.",
-            "It’s built with React Native, so it works smoothly on both iOS and Android with a clean, modern design.",
+            // "Our Food Delivery App is a fast and convenient way to order meals from your favorite restaurants.",
+            "This AI Platform will help the user to practice well for the interview question both technical behavioral or according to their choices of background, job roles, fields, experience level. This Platform will give a real-like interview experience so to practice well and user can also ask for the feedback of their interview and tips to enhance their performance.",
           ],
         },
         {
           id: 2,
-          name: "food-delivery-app.com",
+          name: "Project Link",
           icon: "/images/safari.png",
           kind: "file",
           fileType: "url",
-          href: "https://youtu.be/LKrX390fJMw?si=cExkuVhf2DTV9G2-",
+          href: "https://github.com/Abdal192003/ai_mock_interviews",
           position: "top-10 right-20",
         },
         {
           id: 4,
-          name: "food-delivery-app.png",
+          name: "AI Mock Interviews.png",
           icon: "/images/image.png",
           kind: "file",
           fileType: "img",
           position: "top-52 right-80",
-          imageUrl: "/images/project-3.png",
+          imageUrl: "/images/aimock.png",
         },
         {
           id: 5,
@@ -397,25 +393,25 @@ const ABOUT_LOCATION = {
       kind: "file",
       fileType: "img",
       position: "top-10 left-5",
-      imageUrl: "/images/adrian.jpg",
+      imageUrl: "/images/abdal.jpeg",
     },
     {
       id: 2,
-      name: "casual-me.png",
+      name: "me.png",
       icon: "/images/image.png",
       kind: "file",
       fileType: "img",
       position: "top-28 right-72",
-      imageUrl: "/images/adrian-2.jpg",
+      // imageUrl: "/images/adrian-2.jpg",
     },
     {
       id: 3,
-      name: "conference-me.png",
+      name: "me.png",
       icon: "/images/image.png",
       kind: "file",
       fileType: "img",
       position: "top-52 left-80",
-      imageUrl: "/images/adrian-3.jpeg",
+      // imageUrl: "/images/adrian-3.jpeg",
     },
     {
       id: 4,
@@ -425,12 +421,12 @@ const ABOUT_LOCATION = {
       fileType: "txt",
       position: "top-60 left-5",
       subtitle: "Meet the Developer Behind the Code",
-      image: "/images/adrian.jpg",
+      image: "/images/abdal2.jpeg",
       description: [
-        "Hey! I’m Adrian 👋, a web developer who enjoys building sleek, interactive websites that actually work well.",
-        "I specialize in JavaScript, React, and Next.js—and I love making things feel smooth, fast, and just a little bit delightful.",
-        "I’m big on clean UI, good UX, and writing code that doesn’t need a search party to debug.",
-        "Outside of dev work, you'll find me tweaking layouts at 2AM, sipping overpriced coffee, or impulse-buying gadgets I absolutely convinced myself I needed 😅",
+        "Hey! I’m Abdal Ahmad Khan 👋, a Final-year Electronics and Computer Science undergraduate at KIIT University Bhubaneswar (CGPA: 8.8/10).", 
+        "Passionate about building scalable and AI integrated application. Continuously learning new technologies and enhancing problem-solving abilities to solve real world challenges and contribute to innovative software projects.",
+        // "abilities to solve real world challenges.",
+        // "Seeking an SDE role to build scalable, reliable software solutions."
       ],
     },
   ],
@@ -450,7 +446,7 @@ const RESUME_LOCATION = {
       kind: "file",
       fileType: "pdf",
       // you can add `href` if you want to open a hosted resume
-      // href: "/your/resume/path.pdf",
+      href: "/files/resume.pdf",
     },
   ],
 };
